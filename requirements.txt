@@ -1,0 +1,11 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-multipart==0.0.20
+opencv-python-headless==4.11.0.86
+mediapipe==0.10.21
+numpy==1.26.4
+pydantic==2.11.4
+streamlit==1.45.1
+requests==2.32.3
+pandas==2.2.3
+pytest==8.3.5
